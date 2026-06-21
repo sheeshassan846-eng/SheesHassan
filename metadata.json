@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio & Voice Chat",
+  "description": "High-fidelity AI study assistant, interactive flashcards, visual quizzes, notes summarizer, and voice chat platform with audio feedback and interactive canvas drawings.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
